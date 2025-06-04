@@ -6,15 +6,15 @@ This is **the** place to learn vehicle dynamics knowledge and how to use our sim
 
 ### Repository Specific
 
-* [Getting Started](/getting-started)
+* [[Getting Started]]
 
 ### Using Repository Software
 
-* [mattGPT](mattGPT)
-* [Double Track Model](double-track-model)
+* [[mattGPT]]
+* [[Double Track Model]]
 
 ### Vehicle Dynamics Theory
 
-* [Torque Vectoring](/torque-vectoring)
+* [[Torque Vectoring]]
 
 
