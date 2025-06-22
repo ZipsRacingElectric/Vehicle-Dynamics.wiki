@@ -26,5 +26,6 @@ This is **the** place to learn vehicle dynamics knowledge and how to use our sim
 * [[Auto-tuning]]
 * [[Model Validation]]
 * [[Hardware-in-the-loop]]
+* [[Stability and Control Considerations]]
 
 
