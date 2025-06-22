@@ -19,7 +19,7 @@ This is **the** place to learn vehicle dynamics knowledge and how to use our sim
 * [[Vertical Vehicle Models]]
 
 ### Torque Vectoring Development
-* [[Torque Vectoring]]
+* [[Torque Vectoring Overview]]
 * [[Reference Generation]]
 * [[Yaw Control]]
 * [[Torque Optimization]]
