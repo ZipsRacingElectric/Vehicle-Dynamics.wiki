@@ -17,6 +17,14 @@ This is **the** place to learn vehicle dynamics knowledge and how to use our sim
 * [[Tires]]
 * [[Horizontal Vehicle Models]]
 * [[Vertical Vehicle Models]]
+
+### Torque Vectoring Development
 * [[Torque Vectoring]]
+* [[Reference Generation]]
+* [[Yaw Control]]
+* [[Torque Optimization]]
+* [[Auto-tuning]]
+* [[Model Validation]]
+* [[Hardware-in-the-loop]]
 
 
